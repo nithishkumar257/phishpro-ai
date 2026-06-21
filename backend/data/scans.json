@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SCN-86BF73EF",
+    "date": "2026-06-20 19:14:45",
+    "subject": "Unknown Subject",
+    "sender": "Unknown Sender",
+    "result": "Phishing",
+    "confidence": "67.0%",
+    "is_phishing": true,
+    "confidence_raw": 67.0
+  },
+  {
+    "id": "SCN-93A34FEF",
+    "date": "2026-06-20 19:14:33",
+    "subject": "Unknown Subject",
+    "sender": "Unknown Sender",
+    "result": "Suspicious",
+    "confidence": "70.0%",
+    "is_phishing": false,
+    "confidence_raw": 70.0
+  },
+  {
+    "id": "SCN-DC924638",
+    "date": "2026-06-20 17:11:27",
+    "subject": "Unknown Subject",
+    "sender": "Unknown Sender",
+    "result": "Safe",
+    "confidence": "100.0%",
+    "is_phishing": false,
+    "confidence_raw": 100.0
+  },
+  {
+    "id": "SCN-52337090",
+    "date": "2026-06-20 16:44:25",
+    "subject": "Unknown Subject",
+    "sender": "Unknown Sender",
+    "result": "Safe",
+    "confidence": "100.0%",
+    "is_phishing": false,
+    "confidence_raw": 100.0
+  }
+]
